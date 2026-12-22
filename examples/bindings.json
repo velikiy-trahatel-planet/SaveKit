@@ -1,0 +1,63 @@
+{
+  "profiles": [
+    {
+      "key": "world",
+      "version": 1
+    },
+    {
+      "key": "prefs",
+      "version": 1
+    }
+  ],
+  "bindings": [
+    {
+      "id": "actor.01",
+      "profile": "world",
+      "target": "Player",
+      "rules": [
+        {
+          "property": "position",
+          "key": "pos",
+          "adapterId": "vector2",
+          "required": true
+        },
+        {
+          "property": "Energy",
+          "key": "energy",
+          "adapterId": "int",
+          "required": false
+        }
+      ],
+      "excluded": [
+        "velocity",
+        "visible"
+      ]
+    },
+    {
+      "id": "lamp.01",
+      "profile": "world",
+      "target": "Lamp",
+      "rules": [
+        {
+          "property": "visible",
+          "key": "on",
+          "adapterId": "bool",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "audio.01",
+      "profile": "prefs",
+      "target": "AudioSettings",
+      "rules": [
+        {
+          "property": "Volume",
+          "key": "volume",
+          "adapterId": "float",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

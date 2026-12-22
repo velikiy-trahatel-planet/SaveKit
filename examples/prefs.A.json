@@ -1,0 +1,12 @@
+{
+  "profile": "prefs",
+  "version": 1,
+  "objects": [
+    {
+      "id": "audio.01",
+      "fields": {
+        "volume": 0.65
+      }
+    }
+  ]
+}

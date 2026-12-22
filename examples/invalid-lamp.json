@@ -1,0 +1,22 @@
+{
+  "profile": "world",
+  "version": 1,
+  "objects": [
+    {
+      "id": "actor.01",
+      "fields": {
+        "pos": [
+          96,
+          48
+        ],
+        "energy": 7
+      }
+    },
+    {
+      "id": "lamp.01",
+      "fields": {
+        "on": "да"
+      }
+    }
+  ]
+}
