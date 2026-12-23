@@ -7,6 +7,10 @@
     {
       "key": "prefs",
       "version": 1
+    },
+    {
+      "key": "inventory",
+      "version": 1
     }
   ],
   "bindings": [
@@ -55,6 +59,19 @@
           "property": "Volume",
           "key": "volume",
           "adapterId": "float",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "bag.01",
+      "profile": "inventory",
+      "target": "Bag",
+      "rules": [
+        {
+          "property": "Items",
+          "key": "items",
+          "adapterId": "inventory.v1",
           "required": true
         }
       ]

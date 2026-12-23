@@ -1,0 +1,21 @@
+{
+  "profile": "inventory",
+  "version": 1,
+  "objects": [
+    {
+      "id": "bag.01",
+      "fields": {
+        "items": [
+          {
+            "item": "key",
+            "count": 1
+          },
+          {
+            "item": "herb",
+            "count": 3
+          }
+        ]
+      }
+    }
+  ]
+}
